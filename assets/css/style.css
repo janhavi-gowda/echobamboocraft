@@ -1,0 +1,95 @@
+/* Basic reset */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, Helvetica, sans-serif; background: #f5f5f3; color: #222; }
+.container { width: 95%; max-width: 1100px; margin: 18px auto; }
+
+/* Header */
+.site-header { background: #2d5a27; color: #fff; padding: 12px 0; }
+.header-row { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.brand a { color: #fff; text-decoration:none; display:flex; align-items:center; gap:10px; font-weight:700; }
+.logo { height:50px; width:auto; display:inline-block; border-radius:6px; vertical-align: middle; margin-right:10px; }
+
+/* Search */
+.search-and-menu { display: flex; align-items: center; gap: 20px; }
+.search-form { display:inline-flex; }
+.search-form input { padding:8px 10px; border-radius:4px 0 0 4px; border: none; outline:none; width:220px; }
+.search-form button { padding:8px 12px; background:#fff; border-radius:0 4px 4px 0; border:none; cursor:pointer; }
+
+/* Main navigation */
+.main-nav { display: flex; gap: 15px; align-items: center; }
+.main-nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+.main-nav a:hover {
+  background: #1e431d;
+  color: #fff;
+}
+
+/* Three dots menu */
+.three-dots { position: relative; display:inline-block; }
+#dotsBtn { background:transparent; border:none; color:#fff; font-size:20px; cursor:pointer; }
+.dots-menu { display:none; position:absolute; right:0; top:28px; background:#fff; color:#222; border-radius:6px; box-shadow:0 6px 18px rgba(0,0,0,0.15); min-width:160px; z-index:50; }
+.dots-menu a { display:block; padding:10px 12px; text-decoration:none; color:inherit; border-bottom:1px solid #eee; }
+.dots-menu a:last-child{ border-bottom:none; }
+.dots-menu a:hover { background:#f0f0f0; }
+
+/* Cards & product grid */
+.products-grid { display:grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap:16px; margin-top:16px; }
+.card { background:#fff; padding:12px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.06); display:flex; flex-direction:column; }
+.card img { width:100%; height:160px; object-fit:cover; border-radius:6px; }
+.card h3 { margin:8px 0; font-size:18px; }
+.card p { font-size:14px; margin-bottom:8px; color:#444; flex-grow:1; }
+.card .price { font-weight:700; margin-bottom:8px; }
+.card .actions { display:flex; gap:8px; }
+
+/* Buttons */
+button, .btn {
+  background:#2d5a27; 
+  color:#fff; 
+  border:none; 
+  padding:8px 10px; 
+  border-radius:6px; 
+  cursor:pointer; 
+  text-decoration:none;
+}
+button.secondary, .btn.secondary { background:#6c8b5a; }
+
+/* Forms */
+.form-card { background:#fff; padding:18px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.06); max-width:700px; margin:auto; }
+.form-row { margin-bottom:12px; }
+.form-row label { display:block; margin-bottom:6px; font-weight:600; }
+.form-row input[type="text"],
+.form-row input[type="email"],
+.form-row input[type="password"],
+.form-row input[type="number"],
+.form-row textarea,
+.form-row select { width:100%; padding:10px; border-radius:6px; border:1px solid #ddd; }
+
+/* Cart / Table */
+.table { width:100%; border-collapse: collapse; background:#fff; border-radius:8px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); }
+.table th, .table td { padding:12px; border-bottom:1px solid #eee; text-align:left; }
+.table th { background:#f7f7f7; font-weight:700; }
+
+/* Footer */
+.site-footer { margin-top:30px; padding:20px 0; background:#f0f0f0; text-align:center; color:#333; }
+
+/* Responsive */
+@media (max-width:600px){
+  .search-form input { width:120px; }
+  .header-row { flex-direction:column; align-items:flex-start; gap:8px; }
+  .main-nav { flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+}
+.review { margin-bottom:10px; }
+.rev-head { display:flex; justify-content:space-between; align-items:center; gap:10px; }
+.rev-stars { color:#f5a623; font-weight:700; }
+.rev-date { color:#777; font-size:12px; }
+.rev-img img { max-width:220px; border-radius:6px; margin-top:8px; }
+.card img { width:100%; height:auto; border-radius:6px; }
+.card h3 { margin:8px 0; }
+.card textarea { width:100%; padding:6px; margin-top:6px; border-radius:6px; border:1px solid #ddd; }
+.card p { margin:6px 0; }
